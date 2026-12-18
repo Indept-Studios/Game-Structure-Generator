@@ -111,5 +111,5 @@ autoload:
 
 ## License
 
-MIT (or specify your preferred license)
+MIT
 
